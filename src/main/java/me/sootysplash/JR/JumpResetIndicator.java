@@ -42,7 +42,7 @@ public class JumpResetIndicator implements ModInitializer {
             return;
         }
 
-        if (mc.screen != null && mc.screen.getTitle().getString().equals(ModMenuJR.jrScreenName)) {
+        if (mc.gui.screen() != null && mc.gui.screen().getTitle().getString().equals(ModMenuJR.jrScreenName)) {
             return;
         }
 

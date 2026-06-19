@@ -124,7 +124,7 @@ public class ModMenuJR implements ModMenuApi {
         mc.execute(() -> {
             int[] currentOffset = new int[]{config.x, config.y};
             double[] currentScale = new double[]{config.scale};
-            mc.setScreen(new Screen(Component.nullToEmpty(jrScreenName)) {
+            mc.gui.setScreen(new Screen(Component.nullToEmpty(jrScreenName)) {
                 {
                     addRenderableOnly((graphics, i1, i2, i3) -> {
                         int x = graphics.guiWidth() / 2;
@@ -250,7 +250,7 @@ public class ModMenuJR implements ModMenuApi {
 
                 @Override
                 public void onClose() {
-                    mc.setScreen(new ModMenuJR().getModConfigScreenFactory().create(null));
+                    mc.gui.setScreen(new ModMenuJR().getModConfigScreenFactory().create(null));
                 }
 
                 @Override
